@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Girls Who Code</title>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<nav class="gwc-nav">
+    <a href="index.html" class="gwc-logo">
+        <div class="gwc-logo-wrap">
+            <span class="gwc-logo-small">girls who</span>
+            <span class="gwc-logo-text">c<em>O</em>de</span>
+        </div>
+    </a>
+    <ul class="gwc-nav-links">
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="donate.html">Donate</a></li>
+    </ul>
+    <a href="get-involved.html" class="gwc-btn-outline">Get Updates</a>
+    <button class="gwc-hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+
+<section class="gwc-hero gwc-hero--donate">
+    <div class="gwc-hero-left">
+        <div class="gwc-hero-tag">Donate</div>
+        <h1>Fund The<br>Future</h1>
+    </div>
+    <div class="gwc-hero-right">
+        <h2>Your gift unlocks opportunity for the next generation of women in tech.</h2>
+        <p>Girls Who Code is a 501(c)(3) nonprofit organization. Every dollar you give goes directly toward free programs, curriculum development, and community support for girls across the country and around the world.</p>
+    </div>
+</section>
+
+<section class="gwc-donate-section">
+    <div class="gwc-donate-left">
+        <div class="gwc-donate-form-label">Make a Gift</div>
+        <h2 class="gwc-donate-form-title">Choose Your Impact</h2>
+        <svg class="gwc-wave-line" viewBox="0 0 200 12" fill="none"><path d="M2 6 Q20 1 40 6 Q60 11 80 6 Q100 1 120 6 Q140 11 160 6 Q180 1 198 6" stroke="#00b4a0" stroke-width="2.5" stroke-linecap="round"/></svg>
+
+        <div class="gwc-donate-frequency">
+            <button class="gwc-freq-btn gwc-freq-btn--active" data-freq="monthly">Monthly</button>
+            <button class="gwc-freq-btn" data-freq="once">One-Time</button>
+        </div>
+
+        <div class="gwc-donate-amounts">
+            <button class="gwc-amount-btn" data-amount="25">$25</button>
+            <button class="gwc-amount-btn" data-amount="50">$50</button>
+            <button class="gwc-amount-btn gwc-amount-btn--active" data-amount="100">$100</button>
+            <button class="gwc-amount-btn" data-amount="250">$250</button>
+            <button class="gwc-amount-btn" data-amount="500">$500</button>
+            <button class="gwc-amount-btn gwc-amount-btn--custom" data-amount="custom">Other</button>
+        </div>
+
+        <div class="gwc-donate-custom-wrap" id="gwc-custom-amount-wrap">
+            <div class="gwc-donate-custom-field-wrap">
+                <span class="gwc-donate-currency">$</span>
+                <input type="number" id="gwc-custom-amount" class="gwc-donate-custom-input" placeholder="Enter amount" min="1"/>
+            </div>
+        </div>
+
+        <div class="gwc-donate-impact-note">
+            <svg viewBox="0 0 20 20" width="20" height="20" fill="none" style="flex-shrink:0;margin-top:2px;"><circle cx="10" cy="10" r="9" stroke="#00b4a0" stroke-width="1.5"/><path d="M10 6 L10 11" stroke="#00b4a0" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14" r="1" fill="#00b4a0"/></svg>
+            <span id="gwc-impact-text">$100/month provides a year of coding education for one girl.</span>
+        </div>
+
+        <div class="gwc-donate-name-row">
+            <div class="gwc-donate-field-wrap">
+                <label class="gwc-donate-label">First Name</label>
+                <input type="text" class="gwc-donate-input" placeholder="Jane"/>
+            </div>
+            <div class="gwc-donate-field-wrap">
+                <label class="gwc-donate-label">Last Name</label>
+                <input type="text" class="gwc-donate-input" placeholder="Doe"/>
+            </div>
+        </div>
+        <div class="gwc-donate-field-wrap gwc-donate-field-wrap--full">
+            <label class="gwc-donate-label">Email Address</label>
+            <input type="email" class="gwc-donate-input" placeholder="jane@example.com" id="donate-email"/>
+        </div>
+
+        <button class="gwc-donate-submit" id="gwc-donate-submit">Donate Now</button>
+        <p class="gwc-donate-legal">Girls Who Code is a 501(c)(3) organization. Your donation is tax-deductible to the fullest extent of the law.</p>
+    </div>
+
+    <div class="gwc-donate-right">
+        <div class="gwc-donate-impact-card">
+            <div class="gwc-donate-impact-title">Your Gift in Action</div>
+            <div class="gwc-donate-impact-list">
+                <div class="gwc-donate-impact-item">
+                    <div class="gwc-donate-impact-amount">$25</div>
+                    <div class="gwc-donate-impact-desc">Provides one student with a month of access to our online learning tools and curriculum.</div>
+                </div>
+                <div class="gwc-donate-impact-item">
+                    <div class="gwc-donate-impact-amount">$50</div>
+                    <div class="gwc-donate-impact-desc">Covers the cost of materials for one Club meeting, including supplies for up to 20 students.</div>
+                </div>
+                <div class="gwc-donate-impact-item gwc-donate-impact-item--highlighted">
+                    <div class="gwc-donate-impact-amount">$100</div>
+                    <div class="gwc-donate-impact-desc">Funds a full year of coding education for one girl from an underrepresented background.</div>
+                </div>
+                <div class="gwc-donate-impact-item">
+                    <div class="gwc-donate-impact-amount">$250</div>
+                    <div class="gwc-donate-impact-desc">Supports one student through our full Summer Immersion Program, including mentorship.</div>
+                </div>
+                <div class="gwc-donate-impact-item">
+                    <div class="gwc-donate-impact-amount">$500</div>
+                    <div class="gwc-donate-impact-desc">Helps launch a brand-new Girls Who Code Club in an underserved community near you.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gwc-donate-trust">
+            <div class="gwc-donate-trust-item">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><circle cx="16" cy="16" r="14" stroke="#00b4a0" stroke-width="2"/><path d="M10 16 L14 20 L22 12" stroke="#00b4a0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Secure & encrypted payment</span>
+            </div>
+            <div class="gwc-donate-trust-item">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><circle cx="16" cy="16" r="14" stroke="#00b4a0" stroke-width="2"/><path d="M10 16 L14 20 L22 12" stroke="#00b4a0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Cancel monthly gifts anytime</span>
+            </div>
+            <div class="gwc-donate-trust-item">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><circle cx="16" cy="16" r="14" stroke="#00b4a0" stroke-width="2"/><path d="M10 16 L14 20 L22 12" stroke="#00b4a0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Tax receipt sent automatically</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gwc-testimonial">
+    <div class="gwc-testimonial-border"></div>
+    <div class="gwc-testimonial-inner">
+        <div class="gwc-testimonial-left">
+            <blockquote>"Donating to Girls Who Code is one of the best investments I've ever made. These girls are going to change everything."</blockquote>
+            <cite>Sarah Park, Annual Donor since 2018</cite>
+        </div>
+        <div class="gwc-testimonial-img">
+            <img src="assets/images/donate-testimonial.png" alt="Sarah Park" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+    </div>
+</section>
+
+<section class="gwc-impact">
+    <h2>Where Your Money Goes</h2>
+    <svg class="gwc-wave-line" viewBox="0 0 200 12" fill="none" style="margin: 16px auto 24px;"><path d="M2 6 Q20 1 40 6 Q60 11 80 6 Q100 1 120 6 Q140 11 160 6 Q180 1 198 6" stroke="#00b4a0" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <p class="gwc-impact-intro">We are committed to transparency and to maximizing the impact of every gift we receive. Here's how we put your generosity to work.</p>
+    <div class="gwc-impact-stats">
+        <div class="gwc-stat-card">
+            <div class="gwc-stat-number">87%</div>
+            <div class="gwc-stat-label">Programs & Services</div>
+            <p class="gwc-stat-desc">87 cents of every dollar goes directly toward programs that serve girls and women in technology fields.</p>
+        </div>
+        <div class="gwc-stat-card">
+            <div class="gwc-stat-number">8%</div>
+            <div class="gwc-stat-label">Fundraising</div>
+            <p class="gwc-stat-desc">A small portion of funds support the fundraising efforts that allow us to sustain and grow our programs.</p>
+        </div>
+        <div class="gwc-stat-card">
+            <div class="gwc-stat-number">5%</div>
+            <div class="gwc-stat-label">Management</div>
+            <p class="gwc-stat-desc">Operational overhead is kept to a minimum, ensuring your gift goes as far as possible toward our mission.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="gwc-footer">
+    <div class="gwc-footer-left">
+        <div class="gwc-footer-role">
+            <span>I am a/n</span>
+            <div class="gwc-radio-group">
+                <label class="gwc-radio-item">
+                    <input type="radio" name="gwc-role" value="adult" checked>
+                    <div class="gwc-radio-circle"><div class="gwc-radio-dot"></div></div>
+                    <span class="gwc-radio-label">Adult</span>
+                </label>
+                <label class="gwc-radio-item">
+                    <input type="radio" name="gwc-role" value="student">
+                    <div class="gwc-radio-circle"><div class="gwc-radio-dot"></div></div>
+                    <span class="gwc-radio-label">Student</span>
+                </label>
+            </div>
+        </div>
+        <input type="email" class="gwc-email-field" placeholder="email address">
+        <div class="gwc-email-note">By entering your email address, you are confirming that you are 13+.</div>
+        <button class="gwc-btn-signup">Sign Up Now</button>
+    </div>
+    <div class="gwc-footer-right">
+        <div class="gwc-footer-links">
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="get-involved.html">Get Involved</a>
+            <a href="donate.html">Donate</a>
+        </div>
+        <div class="gwc-footer-sub-links">
+            <a href="#">Contact</a>
+            <a href="#">FAQ</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
